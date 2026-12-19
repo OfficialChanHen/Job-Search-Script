@@ -1,0 +1,1155 @@
+2026-12-19 18:00:03  [INFO    ]  ============================================================
+2026-12-19 18:00:03  [INFO    ]    JOB HUNTER  —  2026-12-19  —  Chan Hen
+2026-12-19 18:00:03  [INFO    ]  ============================================================
+2026-12-19 18:00:03  [DEBUG   ]  Loaded 20749 previously seen IDs from seen_jobs.json
+2026-12-19 18:00:03  [INFO    ]  🔍 LinkedIn ...
+2026-12-19 18:00:10  [WARNING ]      LinkedIn rate-limited (429) — stopping LinkedIn for today
+2026-12-19 18:00:10  [INFO    ]    ✓ LinkedIn → 8 relevant jobs
+2026-12-19 18:00:10  [DEBUG   ]    fetch_linkedin added 8 raw entries
+2026-12-19 18:00:11  [INFO    ]  🔍 Local part-time near Shakopee ...
+2026-12-19 18:00:11  [WARNING ]      LinkedIn rate-limited (429) — stopping local search
+2026-12-19 18:00:12  [WARNING ]      GET failed [https://api.adzuna.com/v1/api/jobs/us/search/1...]: 503 Server Error: Service Temporarily Unavailable for url: https://api.adzuna.com/v1/api/jobs/us/search/1?app_id=***&app_key=***&what=best+buy&where=Shakopee%2C+MN&distance=72&part_time=1&max_days_old=7&results_per_page=50
+2026-12-19 18:00:12  [WARNING ]      GET failed [https://api.adzuna.com/v1/api/jobs/us/search/1...]: 503 Server Error: Service Temporarily Unavailable for url: https://api.adzuna.com/v1/api/jobs/us/search/1?app_id=***&app_key=***&what=apple+store&where=Shakopee%2C+MN&distance=72&part_time=1&max_days_old=7&results_per_page=50
+2026-12-19 18:00:12  [WARNING ]      GET failed [https://api.adzuna.com/v1/api/jobs/us/search/1...]: 503 Server Error: Service Temporarily Unavailable for url: https://api.adzuna.com/v1/api/jobs/us/search/1?app_id=***&app_key=***&what=verizon&where=Shakopee%2C+MN&distance=72&part_time=1&max_days_old=7&results_per_page=50
+2026-12-19 18:00:12  [WARNING ]      GET failed [https://api.adzuna.com/v1/api/jobs/us/search/1...]: 503 Server Error: Service Temporarily Unavailable for url: https://api.adzuna.com/v1/api/jobs/us/search/1?app_id=***&app_key=***&what=t-mobile&where=Shakopee%2C+MN&distance=72&part_time=1&max_days_old=7&results_per_page=50
+2026-12-19 18:00:12  [WARNING ]      GET failed [https://api.adzuna.com/v1/api/jobs/us/search/1...]: 503 Server Error: Service Temporarily Unavailable for url: https://api.adzuna.com/v1/api/jobs/us/search/1?app_id=***&app_key=***&what=micro+center&where=Shakopee%2C+MN&distance=72&part_time=1&max_days_old=7&results_per_page=50
+2026-12-19 18:00:12  [WARNING ]      GET failed [https://api.adzuna.com/v1/api/jobs/us/search/1...]: 503 Server Error: Service Temporarily Unavailable for url: https://api.adzuna.com/v1/api/jobs/us/search/1?app_id=***&app_key=***&what=electronics&where=Shakopee%2C+MN&distance=72&part_time=1&max_days_old=7&results_per_page=50
+2026-12-19 18:00:12  [WARNING ]      GET failed [https://api.adzuna.com/v1/api/jobs/us/search/1...]: 503 Server Error: Service Temporarily Unavailable for url: https://api.adzuna.com/v1/api/jobs/us/search/1?app_id=***&app_key=***&what=computer+repair&where=Shakopee%2C+MN&distance=72&part_time=1&max_days_old=7&results_per_page=50
+2026-12-19 18:00:15  [INFO    ]    ✓ Local part-time → 0 jobs
+2026-12-19 18:00:15  [DEBUG   ]    fetch_local_parttime added 0 raw entries
+2026-12-19 18:00:16  [INFO    ]  🔍 Dice ...
+2026-12-19 18:00:43  [INFO    ]    ✓ Dice → 65 relevant jobs
+2026-12-19 18:00:43  [DEBUG   ]    fetch_dice added 65 raw entries
+2026-12-19 18:00:44  [INFO    ]  🔍 Himalayas ...
+2026-12-19 18:00:48  [INFO    ]    ✓ Himalayas → 14 relevant jobs
+2026-12-19 18:00:48  [DEBUG   ]    fetch_himalayas added 14 raw entries
+2026-12-19 18:00:48  [INFO    ]  🔍 Hacker News Who's Hiring ...
+2026-12-19 18:01:04  [INFO    ]    ✓ Hacker News → 2 relevant jobs
+2026-12-19 18:01:04  [DEBUG   ]    fetch_hn_hiring added 2 raw entries
+2026-12-19 18:01:05  [INFO    ]  🔍 SimplifyJobs new-grad feed ...
+2026-12-19 18:01:05  [INFO    ]    ✓ SimplifyJobs → 265 relevant jobs
+2026-12-19 18:01:05  [DEBUG   ]    fetch_simplify_newgrad added 265 raw entries
+2026-12-19 18:01:06  [INFO    ]  🔍 GitHub new-grad markdown lists ...
+2026-12-19 18:01:06  [DEBUG   ]      GitHub/speedyapply: kept 240
+2026-12-19 18:01:06  [DEBUG   ]      GitHub/zapplyjobs: kept 50
+2026-12-19 18:01:06  [INFO    ]    ✓ GitHub markdown lists → 290 relevant jobs
+2026-12-19 18:01:06  [DEBUG   ]    fetch_markdown_newgrad added 290 raw entries
+2026-12-19 18:01:07  [INFO    ]  🔍 Greenhouse company boards ...
+2026-12-19 18:01:07  [DEBUG   ]      stripe: kept 1/741
+2026-12-19 18:01:08  [DEBUG   ]      airbnb: kept 0/189
+2026-12-19 18:01:09  [DEBUG   ]      databricks: kept 0/745
+2026-12-19 18:01:09  [DEBUG   ]      robinhood: kept 4/214
+2026-12-19 18:01:10  [DEBUG   ]      coinbase: kept 2/221
+2026-12-19 18:01:11  [DEBUG   ]      doordashusa: kept 0/389
+2026-12-19 18:01:11  [DEBUG   ]      dropbox: kept 0/78
+2026-12-19 18:01:11  [DEBUG   ]      datadog: kept 0/392
+2026-12-19 18:01:12  [DEBUG   ]      cloudflare: kept 0/561
+2026-12-19 18:01:13  [DEBUG   ]      mongodb: kept 0/455
+2026-12-19 18:01:13  [DEBUG   ]      okta: kept 0/331
+2026-12-19 18:01:14  [DEBUG   ]      twilio: kept 0/103
+2026-12-19 18:01:14  [DEBUG   ]      reddit: kept 0/175
+2026-12-19 18:01:18  [DEBUG   ]      spacex: kept 169/3584
+2026-12-19 18:01:19  [DEBUG   ]      anthropic: kept 1/726
+2026-12-19 18:01:19  [DEBUG   ]      figma: kept 0/152
+2026-12-19 18:01:20  [DEBUG   ]      discord: kept 0/23
+2026-12-19 18:01:20  [DEBUG   ]      duolingo: kept 0/61
+2026-12-19 18:01:20  [DEBUG   ]      instacart: kept 0/82
+2026-12-19 18:01:21  [DEBUG   ]      pinterest: kept 0/129
+2026-12-19 18:01:21  [DEBUG   ]      lyft: kept 3/141
+2026-12-19 18:01:22  [DEBUG   ]      block: kept 0/178
+2026-12-19 18:01:22  [DEBUG   ]      roblox: kept 18/256
+2026-12-19 18:01:23  [DEBUG   ]      scaleai: kept 1/152
+2026-12-19 18:01:23  [DEBUG   ]      waymo: kept 1/313
+2026-12-19 18:01:24  [DEBUG   ]      nuro: kept 2/92
+2026-12-19 18:01:24  [DEBUG   ]      samsara: kept 1/314
+2026-12-19 18:01:25  [DEBUG   ]      brex: kept 0/283
+2026-12-19 18:01:25  [DEBUG   ]      gusto: kept 0/82
+2026-12-19 18:01:25  [DEBUG   ]      asana: kept 0/116
+2026-12-19 18:01:26  [DEBUG   ]      affirm: kept 5/219
+2026-12-19 18:01:26  [DEBUG   ]      chime: kept 0/76
+2026-12-19 18:01:27  [DEBUG   ]      sofi: kept 0/67
+2026-12-19 18:01:30  [DEBUG   ]      andurilindustries: kept 10/2643
+2026-12-19 18:01:30  [DEBUG   ]      axon: kept 2/446
+2026-12-19 18:01:31  [DEBUG   ]      verkada: kept 9/361
+2026-12-19 18:01:31  [DEBUG   ]      flexport: kept 0/226
+2026-12-19 18:01:32  [DEBUG   ]      toast: kept 0/306
+2026-12-19 18:01:32  [DEBUG   ]      hubspotjobs: kept 0/31
+2026-12-19 18:01:33  [DEBUG   ]      squarespace: kept 0/20
+2026-12-19 18:01:33  [DEBUG   ]      peloton: kept 0/50
+2026-12-19 18:01:33  [DEBUG   ]      epicgames: kept 0/105
+2026-12-19 18:01:34  [DEBUG   ]      riotgames: kept 0/191
+2026-12-19 18:01:34  [DEBUG   ]      wizinc: kept 0/84
+2026-12-19 18:01:35  [DEBUG   ]      gleanwork: kept 0/112
+2026-12-19 18:01:35  [DEBUG   ]      fivetran: kept 0/168
+2026-12-19 18:01:36  [DEBUG   ]      cockroachlabs: kept 0/7
+2026-12-19 18:01:36  [DEBUG   ]      yext: kept 0/27
+2026-12-19 18:01:36  [DEBUG   ]      faire: kept 0/69
+2026-12-19 18:01:37  [DEBUG   ]      mercury: kept 0/60
+2026-12-19 18:01:37  [DEBUG   ]      vercel: kept 0/82
+2026-12-19 18:01:37  [DEBUG   ]      attentive: kept 0/35
+2026-12-19 18:01:38  [DEBUG   ]      webflow: kept 0/0
+2026-12-19 18:01:38  [WARNING ]      GET failed [https://boards-api.greenhouse.io/v1/boards/hextechnologies/jobs...]: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/hextechnologies/jobs?content=true
+2026-12-19 18:01:38  [DEBUG   ]      airtable: kept 0/11
+2026-12-19 18:01:38  [DEBUG   ]      jamf: kept 0/22
+2026-12-19 18:01:39  [DEBUG   ]      janestreet: kept 0/214
+2026-12-19 18:01:39  [DEBUG   ]      wehrtyou: kept 5/81
+2026-12-19 18:01:40  [DEBUG   ]      imc: kept 2/135
+2026-12-19 18:01:40  [DEBUG   ]      optiverus: kept 0/131
+2026-12-19 18:01:40  [INFO    ]    ✓ Greenhouse → 236 relevant jobs
+2026-12-19 18:01:40  [DEBUG   ]    fetch_greenhouse_boards added 236 raw entries
+2026-12-19 18:01:41  [INFO    ]  🔍 Lever company boards ...
+2026-12-19 18:01:44  [INFO    ]    ✓ Lever → 25 relevant jobs
+2026-12-19 18:01:44  [DEBUG   ]    fetch_lever_boards added 25 raw entries
+2026-12-19 18:01:45  [INFO    ]  🔍 Ashby company boards ...
+2026-12-19 18:01:47  [WARNING ]      GET failed [https://api.ashbyhq.com/posting-api/job-board/cursor...]: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor
+2026-12-19 18:01:56  [INFO    ]    ✓ Ashby → 9 relevant jobs
+2026-12-19 18:01:56  [DEBUG   ]    fetch_ashby_boards added 9 raw entries
+2026-12-19 18:01:56  [INFO    ]  🔍 SmartRecruiters company boards ...
+2026-12-19 18:01:58  [INFO    ]    ✓ SmartRecruiters → 5 relevant jobs
+2026-12-19 18:01:58  [DEBUG   ]    fetch_smartrecruiters_boards added 5 raw entries
+2026-12-19 18:01:58  [INFO    ]  🔍 Workday career sites ...
+2026-12-19 18:01:58  [WARNING ]      POST failed [https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/job...]: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs
+2026-12-19 18:01:58  [DEBUG   ]      Target: kept 0/0 candidates
+2026-12-19 18:01:58  [WARNING ]      POST failed [https://usbank.wd1.myworkdayjobs.com/wday/cxs/usbank/US_Bank_Careers/j...]: 429 Client Error: Too Many Requests for url: https://usbank.wd1.myworkdayjobs.com/wday/cxs/usbank/US_Bank_Careers/jobs
+2026-12-19 18:01:58  [DEBUG   ]      U.S. Bank: kept 0/0 candidates
+2026-12-19 18:01:58  [WARNING ]      POST failed [https://ameriprise.wd5.myworkdayjobs.com/wday/cxs/ameriprise/Ameripris...]: 429 Client Error: Too Many Requests for url: https://ameriprise.wd5.myworkdayjobs.com/wday/cxs/ameriprise/Ameriprise/jobs
+2026-12-19 18:01:58  [DEBUG   ]      Ameriprise: kept 0/0 candidates
+2026-12-19 18:02:03  [DEBUG   ]      Securian: kept 0/1 candidates
+2026-12-19 18:02:03  [WARNING ]      POST failed [https://pipersandler.wd501.myworkdayjobs.com/wday/cxs/pipersandler/Pip...]: 429 Client Error: Too Many Requests for url: https://pipersandler.wd501.myworkdayjobs.com/wday/cxs/pipersandler/Piper_Sandler_Careers/jobs
+2026-12-19 18:02:03  [DEBUG   ]      Piper Sandler: kept 0/0 candidates
+2026-12-19 18:02:03  [WARNING ]      POST failed [https://arcticwolf.wd1.myworkdayjobs.com/wday/cxs/arcticwolf/External/...]: 429 Client Error: Too Many Requests for url: https://arcticwolf.wd1.myworkdayjobs.com/wday/cxs/arcticwolf/External/jobs
+2026-12-19 18:02:03  [DEBUG   ]      Arctic Wolf: kept 0/0 candidates
+2026-12-19 18:02:03  [WARNING ]      POST failed [https://chrobinson.wd5.myworkdayjobs.com/wday/cxs/chrobinson/CHRobinso...]: 429 Client Error: Too Many Requests for url: https://chrobinson.wd5.myworkdayjobs.com/wday/cxs/chrobinson/CHRobinson/jobs
+2026-12-19 18:02:03  [DEBUG   ]      C.H. Robinson: kept 0/0 candidates
+2026-12-19 18:02:03  [WARNING ]      POST failed [https://thomsonreuters.wd5.myworkdayjobs.com/wday/cxs/thomsonreuters/E...]: 429 Client Error: Too Many Requests for url: https://thomsonreuters.wd5.myworkdayjobs.com/wday/cxs/thomsonreuters/External_Career_Site/jobs
+2026-12-19 18:02:03  [DEBUG   ]      Thomson Reuters: kept 0/0 candidates
+2026-12-19 18:02:03  [WARNING ]      POST failed [https://landolakes.wd1.myworkdayjobs.com/wday/cxs/landolakes/LandOLake...]: 429 Client Error: Too Many Requests for url: https://landolakes.wd1.myworkdayjobs.com/wday/cxs/landolakes/LandOLakes/jobs
+2026-12-19 18:02:03  [DEBUG   ]      Land O'Lakes: kept 0/0 candidates
+2026-12-19 18:02:04  [WARNING ]      POST failed [https://genmills.wd1.myworkdayjobs.com/wday/cxs/genmills/GMI_External_...]: 429 Client Error: Too Many Requests for url: https://genmills.wd1.myworkdayjobs.com/wday/cxs/genmills/GMI_External_Careers/jobs
+2026-12-19 18:02:04  [DEBUG   ]      General Mills: kept 0/0 candidates
+2026-12-19 18:02:04  [WARNING ]      POST failed [https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCa...]: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs
+2026-12-19 18:02:04  [DEBUG   ]      Medtronic: kept 0/0 candidates
+2026-12-19 18:02:04  [WARNING ]      POST failed [https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs...]: 429 Client Error: Too Many Requests for url: https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs
+2026-12-19 18:02:04  [DEBUG   ]      3M: kept 0/0 candidates
+2026-12-19 18:02:04  [WARNING ]      POST failed [https://xcelenergy.wd1.myworkdayjobs.com/wday/cxs/xcelenergy/External/...]: 429 Client Error: Too Many Requests for url: https://xcelenergy.wd1.myworkdayjobs.com/wday/cxs/xcelenergy/External/jobs
+2026-12-19 18:02:04  [DEBUG   ]      Xcel Energy: kept 0/0 candidates
+2026-12-19 18:02:04  [WARNING ]      POST failed [https://ecolab.wd1.myworkdayjobs.com/wday/cxs/ecolab/Ecolab_External/j...]: 429 Client Error: Too Many Requests for url: https://ecolab.wd1.myworkdayjobs.com/wday/cxs/ecolab/Ecolab_External/jobs
+2026-12-19 18:02:04  [DEBUG   ]      Ecolab: kept 0/0 candidates
+2026-12-19 18:02:04  [WARNING ]      POST failed [https://polaris.wd5.myworkdayjobs.com/wday/cxs/polaris/PolarisJobs/job...]: 429 Client Error: Too Many Requests for url: https://polaris.wd5.myworkdayjobs.com/wday/cxs/polaris/PolarisJobs/jobs
+2026-12-19 18:02:04  [DEBUG   ]      Polaris: kept 0/0 candidates
+2026-12-19 18:02:04  [WARNING ]      POST failed [https://deluxe.wd5.myworkdayjobs.com/wday/cxs/deluxe/USA_CAN/jobs...]: 429 Client Error: Too Many Requests for url: https://deluxe.wd5.myworkdayjobs.com/wday/cxs/deluxe/USA_CAN/jobs
+2026-12-19 18:02:04  [DEBUG   ]      Deluxe: kept 0/0 candidates
+2026-12-19 18:02:07  [DEBUG   ]      SPS Commerce: kept 0/4 candidates
+2026-12-19 18:02:07  [WARNING ]      POST failed [https://bcbsmn.wd5.myworkdayjobs.com/wday/cxs/bcbsmn/bluecrossmn/jobs...]: 429 Client Error: Too Many Requests for url: https://bcbsmn.wd5.myworkdayjobs.com/wday/cxs/bcbsmn/bluecrossmn/jobs
+2026-12-19 18:02:07  [DEBUG   ]      Blue Cross MN: kept 0/0 candidates
+2026-12-19 18:02:07  [WARNING ]      POST failed [https://wf.wd1.myworkdayjobs.com/wday/cxs/wf/WellsFargoJobs/jobs...]: 429 Client Error: Too Many Requests for url: https://wf.wd1.myworkdayjobs.com/wday/cxs/wf/WellsFargoJobs/jobs
+2026-12-19 18:02:07  [DEBUG   ]      Wells Fargo: kept 0/0 candidates
+2026-12-19 18:02:10  [DEBUG   ]      Capital One: kept 0/0 candidates
+2026-12-19 18:02:10  [WARNING ]      POST failed [https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCar...]: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
+2026-12-19 18:02:10  [DEBUG   ]      Nvidia: kept 0/0 candidates
+2026-12-19 18:02:18  [DEBUG   ]      Salesforce: kept 0/18 candidates
+2026-12-19 18:02:18  [WARNING ]      POST failed [https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs...]: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs
+2026-12-19 18:02:18  [DEBUG   ]      PayPal: kept 0/0 candidates
+2026-12-19 18:02:19  [WARNING ]      POST failed [https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs...]: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs
+2026-12-19 18:02:19  [DEBUG   ]      Workday: kept 0/0 candidates
+2026-12-19 18:02:19  [WARNING ]      POST failed [https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs...]: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs
+2026-12-19 18:02:19  [DEBUG   ]      Visa: kept 0/0 candidates
+2026-12-19 18:02:19  [WARNING ]      POST failed [https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/Corporate...]: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs
+2026-12-19 18:02:19  [DEBUG   ]      Mastercard: kept 0/0 candidates
+2026-12-19 18:02:24  [WARNING ]      GET failed [https://chewy.wd5.myworkdayjobs.com/wday/cxs/chewy/External/job/Boston...]: 429 Client Error: Too Many Requests for url: https://chewy.wd5.myworkdayjobs.com/wday/cxs/chewy/External/job/Boston-MA/Software-Engineer-I--Full-Stack--Promotions_R31442
+2026-12-19 18:02:24  [WARNING ]      GET failed [https://chewy.wd5.myworkdayjobs.com/wday/cxs/chewy/External/job/Housto...]: 429 Client Error: Too Many Requests for url: https://chewy.wd5.myworkdayjobs.com/wday/cxs/chewy/External/job/Houston-TX/Control-Systems-Engineer_R29561-1
+2026-12-19 18:02:24  [DEBUG   ]      Chewy: kept 1/3 candidates
+2026-12-19 18:02:24  [WARNING ]      POST failed [https://draftkings.wd1.myworkdayjobs.com/wday/cxs/draftkings/DraftKing...]: 429 Client Error: Too Many Requests for url: https://draftkings.wd1.myworkdayjobs.com/wday/cxs/draftkings/DraftKings/jobs
+2026-12-19 18:02:24  [DEBUG   ]      DraftKings: kept 0/0 candidates
+2026-12-19 18:02:24  [WARNING ]      POST failed [https://etsy.wd5.myworkdayjobs.com/wday/cxs/etsy/Etsy_Careers/jobs...]: 429 Client Error: Too Many Requests for url: https://etsy.wd5.myworkdayjobs.com/wday/cxs/etsy/Etsy_Careers/jobs
+2026-12-19 18:02:24  [DEBUG   ]      Etsy: kept 0/0 candidates
+2026-12-19 18:02:24  [INFO    ]    ✓ Workday → 1 relevant jobs
+2026-12-19 18:02:24  [DEBUG   ]    fetch_workday_boards added 1 raw entries
+2026-12-19 18:02:25  [INFO    ]  🔍 USAJobs ...
+2026-12-19 18:02:25  [INFO    ]    ✓ USAJobs → 15 relevant jobs
+2026-12-19 18:02:25  [DEBUG   ]    fetch_usajobs added 15 raw entries
+2026-12-19 18:02:26  [INFO    ]  🔍 JSearch (Indeed / Glassdoor / ZipRecruiter …) ...
+2026-12-19 18:02:55  [INFO    ]    ✓ JSearch → 7 relevant jobs
+2026-12-19 18:02:55  [DEBUG   ]    fetch_jsearch added 7 raw entries
+2026-12-19 18:02:56  [INFO    ]  🔍 Google Jobs (SerpApi) ...
+2026-12-19 18:03:16  [INFO    ]    ✓ Google Jobs → 14 relevant jobs
+2026-12-19 18:03:16  [DEBUG   ]    fetch_google_jobs added 14 raw entries
+2026-12-19 18:03:17  [INFO    ]  🔍 Google Careers ...
+2026-12-19 18:03:21  [INFO    ]    ✓ Google Careers → 2 relevant jobs
+2026-12-19 18:03:21  [DEBUG   ]    fetch_google_careers added 2 raw entries
+2026-12-19 18:03:22  [INFO    ]  🔍 CareerForce MN ...
+2026-12-19 18:04:46  [INFO    ]    ✓ CareerForce MN → 21 relevant jobs
+2026-12-19 18:04:46  [DEBUG   ]    fetch_careerforce added 21 raw entries
+2026-12-19 18:04:47  [INFO    ]  🔍 Workable ...
+2026-12-19 18:04:48  [WARNING ]      GET failed [https://jobs.workable.com/api/v1/jobs...]: 429 Client Error: Too Many Requests for url: https://jobs.workable.com/api/v1/jobs?query=qa+engineer&location=United+States&day_range=1
+2026-12-19 18:04:48  [WARNING ]      GET failed [https://jobs.workable.com/api/v1/jobs...]: 429 Client Error: Too Many Requests for url: https://jobs.workable.com/api/v1/jobs?query=cloud+engineer&location=United+States&day_range=1
+2026-12-19 18:04:48  [WARNING ]      GET failed [https://jobs.workable.com/api/v1/jobs...]: 429 Client Error: Too Many Requests for url: https://jobs.workable.com/api/v1/jobs?query=ai+engineer&location=United+States&day_range=1
+2026-12-19 18:04:48  [INFO    ]    ✓ Workable → 1 relevant jobs
+2026-12-19 18:04:48  [DEBUG   ]    fetch_workable_search added 1 raw entries
+2026-12-19 18:04:49  [INFO    ]  🔍 YC Work at a Startup ...
+2026-12-19 18:04:58  [INFO    ]    ✓ YC → 9 relevant jobs
+2026-12-19 18:04:58  [DEBUG   ]    fetch_yc_jobs added 9 raw entries
+2026-12-19 18:04:59  [INFO    ]  🔍 Built In ...
+2026-12-19 18:05:16  [INFO    ]    ✓ Built In → 48 relevant jobs
+2026-12-19 18:05:16  [DEBUG   ]    fetch_builtin added 48 raw entries
+2026-12-19 18:05:17  [INFO    ]  🔍 Adzuna ...
+2026-12-19 18:05:23  [INFO    ]    ✓ Adzuna → 13 relevant jobs
+2026-12-19 18:05:23  [DEBUG   ]    fetch_adzuna added 13 raw entries
+2026-12-19 18:05:24  [INFO    ]  🔍 RemoteOK ...
+2026-12-19 18:05:24  [INFO    ]    ✓ RemoteOK → 1 relevant jobs
+2026-12-19 18:05:24  [DEBUG   ]    fetch_remoteok added 1 raw entries
+2026-12-19 18:05:25  [INFO    ]  🔍 Remotive ...
+2026-12-19 18:05:27  [INFO    ]    ✓ Remotive → 0 relevant jobs
+2026-12-19 18:05:27  [DEBUG   ]    fetch_remotive added 0 raw entries
+2026-12-19 18:05:28  [INFO    ]  🔍 We Work Remotely ...
+2026-12-19 18:05:31  [INFO    ]    ✓ We Work Remotely → 10 relevant jobs
+2026-12-19 18:05:31  [DEBUG   ]    fetch_weworkremotely added 10 raw entries
+2026-12-19 18:05:32  [INFO    ]  🔍 Jobicy ...
+2026-12-19 18:05:34  [INFO    ]    ✓ Jobicy → 8 relevant jobs
+2026-12-19 18:05:34  [DEBUG   ]    fetch_jobicy added 8 raw entries
+2026-12-19 18:05:35  [INFO    ]  Total raw entries across all sources: 1069
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Full Stack
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, New Grad
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Jr. Cloud Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Java Developer ID101083
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Java Developer ID101083
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Java Developer ID101083
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Java Developer ID101083
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Java Developer ID101083
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Java Developer ID101083
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Missions Systems Software Engineer - Embedded
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Flight Simulation Software Engineer (Associate, Experienced,
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: DevSecOps Software Engineer, Phantom Works (Associate or Exp
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Java Developer ID101083
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Java Developer ID101083
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Java Developer ID101083
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Java Developer ID101083
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Java Developer ID101083
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Java Developer ID101083
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Java Developer ID101083
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Java Developer ID101083
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Java Developer ID101083
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Java Developer ID101083
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate, Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior MuleSoft Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Support Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Support Engineer I [2nd Shift]
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Quant Developer (Early Career)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: MKTG309: Wordpress Content Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer I, Backend
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Technical Support Specialist I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Purview Compliance Support Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Swedish Voice Recording Participant
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Quality Assurance Specialist - Remote
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Network Administrator, SRE/SWE, Growth Generalist, Sy
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Senior & Junior Developer (AI + Physical Manufacturing)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Product Applications Engineer New Grad
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Developer Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AI Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Quality Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Scientist
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Generalist
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Scientist
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Scientist
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Scientist
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Deep Learning Software Engineer New Grad - Inference and Mod
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software/Firmware Engineer – Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Full Stack Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Scientist Graduate - Product
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Scientist Junior
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: System Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Analyst HeartCare
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Advanced AI Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Data Engineer - Databricks
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Embedded Software Engineer New Grad
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer New Grad - Agent Harnessing
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Analyst - Heartcare
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Infrastructure Engineer New Grad
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Engineering Software Programmer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer Graduate - Infrastructure Distributed Stor
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Software Engineering
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer New Grad - XR Team
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Technology Development Program - Enterprise Resilience Servi
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Scientist Entry Level - LLMs for Fraud Detection
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Analyst
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer 1 - CDS - Engine System Software
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Data & AI Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Machine Learning Engineer New Grad
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Data Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AI Automation Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Starlink Aviation
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Starlink Enterprise Products
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Robotics Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Real-Time Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Application Engineer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Machine Learning Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Analyst
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: R&D Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Machine Learning Engineer - Machine Learning Engineering
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Developer Technology Engineer - Compute Compression and Data
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Development Engineer - AWS Neuron Graph Compiler
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AI Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Developer - EO/IR System Algorithm Development
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Career Accelerator Program - Product Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer New Grad - BS/MS Degree
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer AV HIL Platform and Services – Early Caree
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer 1 - Backend
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: C/C++ GUI Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Systems Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer 0
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineering - CoreAI
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Development Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Product Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Data Analyst
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer 1 - Internal Tooling
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer - Components - Software Tools
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry-Level Full Stack Engineering
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Data Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Developer - 2027 Leadership Development Program
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate AI Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Analytics Engineer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Flight Software Engineer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Applied AI Engineer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer Associate
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Programmer Analyst - Marketing Analytics - Entry-level data 
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Business Data Analyst
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Flight Software Engineer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Hair Care Technical Methods Data Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Infrastructure Engineer New Grad
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer Graduate - GPU Resource Efficiency
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Analyst - Transmission Data Analytics
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Platform Software Diagnostics Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AI Builder New Grad - Emerging Talent
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full-Stack Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Front-End Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AI Builder New Grad - Emerging Talent
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Forward Deployed Engineer - AWS SDE Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Forward Deployed Engineer – Software Engineer Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Engineering Aide / Software Engineering
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer - AWS Platform
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Engineer - Software Development
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Physical AI and Construction Autonomy: Robotics - Simulation
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Application Software Engineer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Applied AI Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate AI Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate AI/ML Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Early Career Flight Software Requirements Engineer - Flight 
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Additive Manufacturing
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Development Engineer - Robotics Manipulation and Au
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Avionics Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Quant Developer – Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AR/VR Applications Engineer - VisionOS Spatial Media - Visio
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Scientist PhD Early Career - Economy
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Product – Platform & Enterprise Full Stack Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level Software Engineer - University of Dayton
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level Software Engineer - NC State Spring 2027
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level Software Engineer - Mines Spring 2027
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer New Grad - Software
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Core Infrastructure
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Core Infrastructure Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AI Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Quantum Software Engineer New Grad
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Business Application Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior AI Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Application Engineer - Robotics Integration
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Engineer – Modem Technologies - Modem Technologies Software
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack AI Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Core Exchange Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Applied Scientist - Machine Learning
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level C++ Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Embedded Software Engineer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior AI-Native Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Java Developer – Intermediate & Senior - Junior
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: IT Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Application Software Engineer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Embedded Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Embedded Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Embedded Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Physical Scientist/Software Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Data Scientist
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Physical Scientist/Software Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Hardware Embedded Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer New Grad
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Embedded Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Storage Systems/Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Machine Learning Engineer – Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Frontend Software Engineer – Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer – Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Storage Systems/Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Embedded Software Engineer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer (CI/CD) - CI/CD
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Storage Systems/Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Analyst
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AI Agentic Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AI & ML Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Cloud Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Scientist
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer Security
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Embedded Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Product Analyst
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AI Engineer Entry Level
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Embedded Software Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Research Scientist - LLM and Foundation Model
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Analytics Developer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior AI Product Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Analytics Analyst 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Engineer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Engineer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer/Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer/Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AI and Machine Learning Resident - Siri Speech
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Front End Accessibility Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Engineer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AI Field Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Systems Engineer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Multiple Teams
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Machine Learning Scientist - Frontier Research, AI for Drug 
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Generalist AI Trainer - Visual Evaluator
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer – Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AI Engineer New Grad
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AI/ML Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Analyst 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Embedded Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Software Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Development Engineer - SoC HAL
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Business Intelligence Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate AI Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Business Intelligence Associate
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Developer Associate
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Solutions Engineer Associate
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full-Stack Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Data Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Business Intelligence Analyst
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AI Tutor – Maltese
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Analyst
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Developer Technology Engineer New Grad - AI
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Quantum Software Engineer - Compiler & Control Systems
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Forward Deployed Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Full-Stack Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Systems Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer I - Creator Monetization
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Developer Technology Engineer - AI - New College Grad 2026
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Verification Engineer - New College Grad 2027
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AR/VR Software Engineer - Spatial System UI - Vision Product
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AR/VR Software Engineer - Spatial System UI - Vision Product
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: 2027 Frontend Software Engineer - Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: 2027 Engine Software Engineer - Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: 2027 Security Software Engineer - Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Embedded Systems Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer I - Managed Identity
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Systems Software Engineer - New College Grad 2026
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Developer - AI Development Workflows
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Identity and Access Management
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Dev Engineer II - AMZ27369.1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Dev Engineer II - AMZ27376.1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AR/VR Applications Engineer - visionOS Spatial Media - Visio
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Dev Engineer II - AMZ27370.1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Development Engineer - Robotics Manipulation and Au
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Dev Engineer II - AMZ27736.1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Executive Assistant I - Software Device OS
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Forward Deployed Engineer - AWS SDE Early Career - US 2027
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Amazon Dedicated Cloud Engineer - Pyxis
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineering - CoreAI
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Developer Technology Engineer - Compute Compression and Data
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Backend Compiler Engineer - New College Grad 2026
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Front-End Engineer - Amazon Leo
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: 2027 Launchpad Software Engineer Program
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Calculations Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer-Developer - Phantom Works Weapons - Associ
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer-Developer - Phantom Works Weapons - Associ
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Developer - Junior
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Full Stack Developer / BSA - CHEC
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Accelerator Software Engineer - Diagnostics and Debug
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate AI Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Human Data
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - EHRA
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Operations Technology & Automation
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Tester - 2026-0232
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Software Quality Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: GE Vernova Nuclear Instrumentation & Controls Embedded Softw
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer Associate- Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AI Associate Software Engineer - Central Tech AI - Partner L
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Morningstar Development Program - MDP: Associate Software En
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Planning
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Simulation Software Engineer / Simulation Software
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer New Grad - Machine Learning Platform - Quo
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Jr. Cloud Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Cloud Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Cloud Engineer - NDC-MAR AWS Platform Operations
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Salesforce Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Fragrance Product Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Development Engineer I in Test - SDET- Onsite
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Development Engineer I in Test - SDET- Onsite
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Placement & Career Services Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate DevOps Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate DevOps Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer - Build & Release Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Quality Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior HubSpot Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Jr. Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Jr. Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Technical Support Engineer - Software - Application Support
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Hardware Embedded Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Java Software Engineer - Junior Level
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Product Support Specialist - Software
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Physical Scientist/Software Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer I - Onsite
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Android Engineer - Crypto Core Trading
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Ground Network Systems - Starlink
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Embedded Software Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level C++ Software Engineer - December 2026 Graduates
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Quality Assurance Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Embedded Software Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Sailpoint IIQ Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Forward Deployed Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Software Engineer - Java - Space Missions
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack AI Engineer - May 2027 Grads
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Cloud Support Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Cloud Support Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Cloud Support Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Cloud Support Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Cloud Support Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Embedded Cyber Software Eng
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Air Force A10 Software Developers/Engineers - APACS - Multip
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: New Graduate Software Engineer - Starshield
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Android Police - News Editor
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Android Police - News Writer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Enterprise Cloud Engineer - Open to hiring at the 
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer I - Entry Level
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Product - New Grad
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: CAD Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Java Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Full Time; Multiple Openings
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Additive Manufacturing
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Systems Engineer - Software Health and Complexity
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Application Developer Springboot Java 6616263
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software QA Engineer - Platform
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Mid
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Quant Developer - Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer - AWS Platform
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Business Application Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Test Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Email Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Ground Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Backend
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AI & Cloud Infra Software Engineer - Fresh Grad
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AI Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Physical AI and Construction Autonomy: Robotics - Simulation
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Defined Networking Associate Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - R1-R4
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer Associate
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer - 6932
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer I - Req 1330
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Flight Software Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Flight Software Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Product Developer - Indoor Heated
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Thermal & Fluid Analysis
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer I - Internal Tooling
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer Data & AI I - Full Time - United States
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Backend Software Engineer - Remote - United States
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Mixed Signal Validation Engineer IOs
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Developer - 2027 Leadership Development Program - H
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineering - Associate - Herndon - VA
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: RF Test Systems Engineer I - Test Software
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AI Developer - Claude + Python - Bradenton / Sarasota - On-S
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Software Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate - Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Embedded / Embedded Software Engineer - Mission an
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Android
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Android
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer I - Backend
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Developer Field Marketer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: MKTG309: Wordpress Content Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: How-to Geek - Tech Writer - Windows - PC Hardware - Software
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer New College Grad - BS/MS Degree - Santa Cl
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Digital Android Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer AV HIL Platform and Services - Early Caree
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Career Developer - Opportunity Accelerator
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Customer Service Representative - Tax Software
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: R&D Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Developer - EO/IR System Algorithm Development
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Cloud Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Backend Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior SharePoint and Power Platform Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Quality Assurance Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Vocational Specialist - M-F Days - Job Developer - Meaningfu
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer 1
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Platform Developer I - Business Applications
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Python Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Robotics Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Business Applications Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Android Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Developer - IBM iSeries - RPG
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Cloud Support Specialist
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Development Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Support Supervisor - Hybrid - Folsom - CA
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Agentic Discovery
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: #Software Engineer - Modem
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer I - CDS / Engine System Software
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Embedded Software Engineer - University Graduate 2027
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: System Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Full Stack Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: IT Developer I - SharePoint/Office 365
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Autonomy Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer - Tech Catalyst Program - All Lo
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Cloud Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer I - Full Stack
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: April 2027 - Leap Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software & Embedded Engineering - Talent Pipeline - Early Ca
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software/Firmware Engineer - Early Career - Dec 2026/Jan 202
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full-Stack Software Engineer - University Relations
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Full Stack Developer / BSA - CHEC
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Calculations Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Software Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineering, AI/Machine Learning, Ask Advisor Sales
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer I, Creator Monetization
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: New Grad- Software Engineer, Integrated Testing
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Development Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Cloud Infrastructure Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: DevOps Engineer  - Advisor I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Development Engineer I in Test (SDET)- Onsite
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Quantum Software Developer, Junior
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Consumer and Community Banking  - United States - Software E
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior 3D Graphics Software Engineer - KS
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: \2027\] Engine Software Engineer, Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Spatial Data Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Analytics Engineer I - FinTech
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: New College Grad - AI Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Scientist, Junior
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Engineer I, Veritas, Security Tools Foundation
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Applied Researcher - Applied AI
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AIML Resident - Machine Learning Research
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AIML Resident - Human Centered Machine Learning
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Analyst Asc - Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Scientist Asc - Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: \2027\] Machine Learning Engineer, Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Analyst I - Consumer Loan Analytics
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Engineer I  (Onsite)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: New College Grad - ASIC Gen-AI Data Scientist
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: New Graduate Engineer, Security Software (Starshield)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Autonomy Systems Engineering Specialist
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Software Quality Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Quality Engineer I - Jabil Defense and Aerospace
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Quality Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, New Grad
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Android Engineer, Crypto Core Trading
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Scientist Product, Corporate Strategy
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Analytics Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Aerospace Software Engineer (Starfall)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AI Software Engineer (Vehicle Engineering)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Application Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Application Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Application Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Application Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Application Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Application Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Application Software Engineer, Employee Experience
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Application Software Engineer, Internal Systems
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Application Software Engineer, Launch Software
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Application Software Engineer, Manufacturing Systems
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Application Software Engineer, Spaceport Experience
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: BAW Filter Design Engineer (Starlink/Akoustis)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: BAW Filter Design Engineer (Starlink/Akoustis)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Engineer (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Engineer (Starlink Mobile)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Engineer (Starship)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Embedded Software Engineer, Satellite Antenna (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Embedded Software Engineer (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Engineer (Application Software)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Engineer (Application Software)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Engineer (Application Software)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Engineer (Application Software)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Engineer, Employee Experience
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer (Application Software)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer, Application Software
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer (CI/CD)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer, Data Platform (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer, Data (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer, Developer Systems
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer, Flight Software
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer, Internal Platforms
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer, Internal Platforms
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer, Internal Systems
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer, Internal Systems
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer, Launch Software
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer, Launch Software
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer, Manufacturing Systems
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer, Manufacturing Systems
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer, Manufacturing Systems
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer, Platform
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer - Simulation & Flight Systems
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Software Engineer (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: GNC Software Engineer (Starship)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: GTM Applications Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: GTM Applications Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Infrastructure Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Infrastructure Engineer (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Infrastructure Engineer (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Infrastructure Engineer (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: IT Support Technician
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: IT Support Technician
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: IT Support Technician
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: IT Support Technician
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: IT Support Technician (Help Desk)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Kubernetes Platform Infrastructure Engineer (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Marketing Systems Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Marketing Systems Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Marketing Systems Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: New Graduate Engineer, Aerospace Software (Starfall)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: New Graduate Engineer, Security Software (Starshield)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: New Graduate Engineer, Security Software (Starshield)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: New Graduate Engineer, Software  - '26/'27  (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: New Graduate Engineer, Software - '26/'27 (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: New Graduate Engineer, Software - '26/'27 (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: New Graduate Engineer, Software (Application Software)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: New Graduate Engineer, Software Security - '26/'27 (Starlink
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: New Graduate Engineer, Software Security - '26/'27 (Starlink
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: New Graduate Engineer, Software Security - '26/'27 (Starlink
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: New Graduate Engineer, Software Security - '26/'27 (Starlink
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: New Graduate Engineer, Software (Starfall)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: New Graduate Engineer, Software (Starship)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: New Graduate Engineer, Software (Starship)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: New Graduate Software Engineer (Starshield)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Product Engineer (Starlink Enterprise)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Propulsion Software Engineer (Falcon Engineering)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Quality Systems Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: RF Silicon Software Engineer (RFIC Engineering)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: RF Software Engineer (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: RF Software Engineer (Starshield)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Satellite Systems Software Engineer (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Simulation Software Engineer (Vehicle Engineering)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Site Reliability Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Site Reliability Engineer, AI Infrastructure (Starshield)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Site Reliability Engineer, AI Infrastructure (Starshield)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Site Reliability Engineer, AI Infrastructure (Starshield)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Site Reliability Engineer, AI Infrastructure (Starshield)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Site Reliability Engineer, Data Center Infrastructure
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Site Reliability Engineer (Infrastructure, Virtualization, &
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Site Reliability Engineer, Kubernetes
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Site Reliability Engineer, Kubernetes
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Site Reliability Engineer, Kubernetes Platform (Starshield)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Site Reliability Engineer, Kubernetes Platform (Starshield)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Site Reliability Engineer, Observability (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Site Reliability Engineer, Observability (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Site Reliability Engineer, Observability (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Site Reliability Engineer, Observability (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Site Reliability Engineer, Platform Infrastructure
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Site Reliability Engineer (Raptor)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Site Reliability Engineer (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Site Reliability Engineer (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Site Reliability Engineer (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Development Test Engineer (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Ads Product
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer (AI Data Engineering)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, AI Infrastructure (Starshield)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, AI Infrastructure (Starshield)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, AI Infrastructure (Starshield)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, AI Infrastructure (Starshield)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Alerts (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer (Application Software)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Application Software
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Backend (C/C++)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Backend (Python/C++)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, C++ (Dragon)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Collision Avoidance (Starshield)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer (Controls Software)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, C++ (Simulations)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Data (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Design Software (Starship)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Design Software (Starship)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, DevOps (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Full Stack (Data & Video Analysis)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Ground Network (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Ground Network Systems (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Hardware Test & Automation (Starshield)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Human Data
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Inference (AI Data Engineering)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Internal Applications
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Kernels/CUDA (C++)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Kernels/CUDA (C++)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Linux Kernel
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Linux Kernel
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Manufacturing
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Manufacturing Infrastructure
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Platform / Infrastructure (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Propulsion Simulation & Data Analysis
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Simulation & Flight Systems
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Simulations (Vehicle Engineering)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer (Starfall)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer (Starlink/Akoustis)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer (Starlink Enterprise)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer (Starshield SI)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer (Starship)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer (Starship)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer (Starship)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Telemetry (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Telemetry (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Test Infrastructure (Application Software
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Test Infrastructure (C/C++)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer (Thermal & Fluid Analysis)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Training/Inference (C++)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Training/Inference (C++)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Infrastructure Engineer (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Infrastructure Engineer (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Space Operations Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Supply Chain Planner, Information Technology
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Supply Chain Planner, Information Technology
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Systems Analyst, Supply Chain (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Wi-Fi Software Engineer (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Wi-Fi Software Engineer (Starlink)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Applied AI, Rotational Program
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Scientist, Algorithms - Dynamic Pricing
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Scientist, Algorithms - Integrity & Identity
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Scientist, Algorithms - Pricing - Rider Engagement
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: [2027] Data Scientist - PhD Early Career - Economy
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: [2027] Data Scientist - PhD Early Career - Safety
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: [2027] Engine Software Engineer, Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: [2027] Frontend Software Engineer, Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: [2027] Machine Learning Engineer, Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: [2027] Security Software Engineer, Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: [2027] Senior Machine Learning Engineer - PhD Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: [2027] Software Engineer, Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Communication Safety
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Data Access
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Data Tooling
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Discovery UX
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Engine Systems
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Frontend - Economy
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Identity and Access Management
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, ROS Knowledge Discovery
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - New Grad
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Autonomy Visualization
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Operations Specialist (12 month duration)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AI Engineer, Customer Success
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Analyst, Early Career (Full Stack)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Early Career (NYC)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Early Career (SF)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer I, Backend
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer I, Backend
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: 2027 Early Career Flight Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: 2027 Early Career Quality Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: 2027 Early Career Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: 2027 Early Career Systems Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Fluids Systems Engineer, Space
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Fluids Systems Engineer, Space Emerging Talent
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Mission Systems Engineer, Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Radar Systems Engineer, Early Career
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Battlespace Awareness
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Tracking
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Technical Software Support Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Unity Developer - Internal Tools
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Backend Engineer - Connectivity
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Backend Software Engineer - University Graduate 2027
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Embedded Software Engineer, Access Control
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Embedded Software Engineer - University Graduate 2027
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack Engineer, Business Systems
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - Data Platform
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Platform Infrastructure
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Technical Support Engineer - University Graduate 2026
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Technical Support Engineer - University Graduate 2027
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Algorithm Developer (Quant Research & Trading) – 2027 Grads
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Algorithm Developer (Quant Research & Trading) – 2027 PhDs
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Electronic Trading Support Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer – C++
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer (C++ or Python) – 2027 Grads
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: 2027 Launchpad Software Engineer Program
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Systems Engineer - Global Development Platform
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Engineer - Talent Acquisition Operations
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Deployment Strategist, New Grad - Intel, US Government
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Forward Deployed Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Forward Deployed Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Forward Deployed Software Engineer - Warp Speed
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Forward Deployed Software Engineer, New Grad - Commercial
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Forward Deployed Software Engineer, New Grad - Commercial
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Forward Deployed Software Engineer, New Grad - Intel, US Gov
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Forward Deployed Software Engineer, New Grad - US Government
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Forward Deployed Software Engineer, New Grad - US Government
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Forward Deployed Software Engineer, New Grad - Warp Speed
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, New Grad
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, New Grad
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, New Grad - Defense
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, New Grad - Defense
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, New Grad - Defense
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, New Grad - Infrastructure
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, New Grad - Infrastructure
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, New Grad - Production Infrastructure
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, New Grad - Production Infrastructure
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, New Grad - Production Infrastructure
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, New Grad - Query Engines
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Embedded Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Embedded Software Engineer - Body Systems
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Systems Engineer - Software Health and Complexity
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Android
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, iOS
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Commercial Solutions Consultant, San Francisco
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Commercial Solutions Consultant, New York
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, New Grad (Dec 2026)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Support Engineer I (FC, Weekend Shift)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Agent (New Grad 2027)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Developer Field Marketer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer, Manufacturing Business Technology Solutio
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Supervisor, Quality Assurance Product Release
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: IT SPECIALIST (CUSTSPT) (TITLE 32)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: IT SPECIALIST (OS/INFOSEC)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: IT Specialist (App Software)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: IT Specialist (CUSTSPT)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: IT SPECIALIST
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Information Technology (Network/Systems Administration)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: IT Specialist (Customer Support)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Information Technology Specialist (SYSADMIN/CUSTSPT) NF-04
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: IT Specialist (Network)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: IT SPECIALIST (SYSADMIN/CUSTSPT)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Information Technology Specialist (Customer Support)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: IT SPECIALIST (CUSTOMER SUPPORT) (TITLE 32)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Test Automation Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Receiving Quality Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level Data Analyst/Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Remote Data Analyst (Entry Level) at Modern Loft Inc. New Yo
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Security Analytics Data Analyst - Entry Level
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Junior Java Developer React.js & Spring AI Focus
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AI/ML Engineer - Junior
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Ads Solutions Engineer, gTech Agency and Partner Engineering
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Customer Solutions Engineer, AI Infrastructure, Google Cloud
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Systems Programmer - z/OS
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Electrician - Mobile Equipment
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Systems Analyst
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Converge Marketing - Data Engineer_Products & Platforms
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Customer Success Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Support Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Forward Deployed Product Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Machine Learning Engineer, Applied AI
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Quality Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Payload Integration Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Founding Product Engineer (AI)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Entry Level Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Forward Deployed Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer - vForce VMS
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: NextGen Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full Stack / AWS Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Product Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Frontend Engineer, Product UI
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: iSeries (AS400) RPG Programmer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Specialist
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Specialist
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Business Insights Analyst I (US)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Insights Analyst
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Business Intelligence Associate
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Power BI Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Research Data Analyst
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Enterprise Systems Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: AI & Automation Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Finance Applications Support Analyst
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer I
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate AI Software Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer - Build & Release Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: GBM - Public Dept-New York-Associate-Software Engineering
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Software Engineer/Software Engineer - Manhattan Be
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Applications Support Analyst
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: WordPress Developer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Implementation Consultant, Fire Prevention
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Enterprise Tier 2 Service Ops & Data Analyst
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: RVP, Solution Engineering - Southwest
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: QA/Test Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Data Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Integration Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Associate Sales Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Sales Engineer, Strategic/Key Accounts
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: [CONTRACT] Part-Time Finance Data Analyst
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Full-Stack Engineer - ElevenMusic
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Product Engineer, Nino
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Software Engineer (Contract)
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Integration Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Developer Advocate
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Business Intelligence Analytics Engineer
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Application Support Engineer (Remote) - US
+2026-12-19 18:05:35  [DEBUG   ]    DUPE skipped: Customer Success Engineer
+2026-12-19 18:05:35  [INFO    ]  Deduplication: 171 new  |  895 duplicates removed
+2026-12-19 18:05:35  [INFO    ]  🔎 Enriching 171 postings (budget 1200s) …
+2026-12-19 18:06:04  [INFO    ]  🔗 Looking for direct company links for 90 board/aggregator postings …
+2026-12-19 18:06:04  [INFO    ]      direct-link index: 25432 postings, 2870 companies with a known board
+2026-12-19 18:06:19  [INFO    ]    ✓ Direct links: found 27 of 90 in 15s
+2026-12-19 18:06:19  [INFO    ]    ✓ Enriched 171/171 in 44s — {'ok': 115, 'retry': 20, 'none': 36} · rate-limited: assetmark.wd5.myworkdayjobs.com, boeing.wd1.myworkdayjobs.com, dtna.wd5.myworkdayjobs.com, fiserv.wd5.myworkdayjobs.com, gdit.wd5.myworkdayjobs.com, gevernova.wd5.myworkdayjobs.com, jci.wd5.myworkdayjobs.com, leidos.wd5.myworkdayjobs.com, mastercard.wd1.myworkdayjobs.com, nike.wd1.myworkdayjobs.com, pae.wd1.myworkdayjobs.com, pg.wd5.myworkdayjobs.com, q2ebanking.wd5.myworkdayjobs.com, rosendin.wd1.myworkdayjobs.com, www.linkedin.com
+2026-12-19 18:06:19  [INFO    ]  Experience filter: dropped 36 postings asking for 2+ years (or LinkedIn Mid-Senior+) once the full description was read
+2026-12-19 18:06:19  [INFO    ]  📄 Wrote 135 rows → jobs_2026-12-19.csv
+2026-12-19 18:06:19  [DEBUG   ]  Saved 20920 total seen IDs to seen_jobs.json
+2026-12-19 18:06:19  [INFO    ]  🟢 Live-posting snapshot: 2012 boards → live_jobs.json
+2026-12-19 18:06:19  [INFO    ]  
+╔══════════════════════════════════════════════════════╗
+2026-12-19 18:06:19  [INFO    ]  ║                JOB HUNT DAILY REPORT                 ║
+2026-12-19 18:06:19  [INFO    ]  ║                      2026-12-19                      ║
+2026-12-19 18:06:19  [INFO    ]  ╠══════════════════════════════════════════════════════╣
+2026-12-19 18:06:19  [INFO    ]  ║  Jobs found:                 135                     ║
+2026-12-19 18:06:19  [INFO    ]  ║    Full-time:                127                     ║
+2026-12-19 18:06:19  [INFO    ]  ║    Unspecified:              4                       ║
+2026-12-19 18:06:19  [INFO    ]  ║    Contract:                 3                       ║
+2026-12-19 18:06:19  [INFO    ]  ║    Part-time:                1                       ║
+2026-12-19 18:06:19  [INFO    ]  ╠══════════════════════════════════════════════════════╣
+2026-12-19 18:06:19  [INFO    ]  ║  Source                 Count                         ║
+2026-12-19 18:06:19  [INFO    ]  ║  ────────────────────── ────────                      ║
+2026-12-19 18:06:19  [INFO    ]  ║  GitHub/speedyapply     26                            ║
+2026-12-19 18:06:19  [INFO    ]  ║  Built In               24                            ║
+2026-12-19 18:06:19  [INFO    ]  ║  GitHub/Simplify        22                            ║
+2026-12-19 18:06:19  [INFO    ]  ║  Dice                   15                            ║
+2026-12-19 18:06:19  [INFO    ]  ║  GitHub/zapplyjobs      12                            ║
+2026-12-19 18:06:19  [INFO    ]  ║  Adzuna                 9                             ║
+2026-12-19 18:06:19  [INFO    ]  ║  CareerForce MN         4                             ║
+2026-12-19 18:06:19  [INFO    ]  ║  LinkedIn               3                             ║
+2026-12-19 18:06:19  [INFO    ]  ║  Greenhouse             3                             ║
+2026-12-19 18:06:19  [INFO    ]  ║  Google/BeBee           3                             ║
+2026-12-19 18:06:19  [INFO    ]  ║  SmartRecruiters        2                             ║
+2026-12-19 18:06:19  [INFO    ]  ║  JSearch/Talent.com     2                             ║
+2026-12-19 18:06:19  [INFO    ]  ║  USAJobs                1                             ║
+2026-12-19 18:06:19  [INFO    ]  ║  Google/Jobrapido       1                             ║
+2026-12-19 18:06:19  [INFO    ]  ║  Google/Lensa           1                             ║
+2026-12-19 18:06:19  [INFO    ]  ║  Google/OPTnation       1                             ║
+2026-12-19 18:06:19  [INFO    ]  ║  Google/Talents By Vaia 1                             ║
+2026-12-19 18:06:19  [INFO    ]  ║  YC                     1                             ║
+2026-12-19 18:06:19  [INFO    ]  ║  Ashby                  1                             ║
+2026-12-19 18:06:19  [INFO    ]  ║  Workable               1                             ║
+2026-12-19 18:06:19  [INFO    ]  ║  JSearch/Talents By Vaia 1                             ║
+2026-12-19 18:06:19  [INFO    ]  ║  Google/Jooble          1                             ║
+2026-12-19 18:06:19  [INFO    ]  ╠══════════════════════════════════════════════════════╣
+2026-12-19 18:06:19  [INFO    ]  ║  CSV: jobs_2026-12-19.csv                            ║
+2026-12-19 18:06:19  [INFO    ]  ╚══════════════════════════════════════════════════════╝
+
+2026-12-19 18:06:19  [INFO    ]  Done ✓
